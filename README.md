@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d12,55:3d7bff,100:8a6bff&height=190&section=header&text=Vraj%20Gandhi&fontSize=46&fontColor=ffffff&fontAlignY=34&desc=Aspiring%20AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer&descSize=16&descAlignY=56" width="100%" alt="Vraj Gandhi — Aspiring AI/ML Engineer and Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=900&color=5F93FF&center=true&vCenter=true&width=620&lines=BSc+IT+%40+LJ+University+%C2%B7+CGPI+8.58;Web+Development+Intern+%40+DG+Intern+Hub;Building+AI+products+and+full-stack+apps;Open+to+opportunities" alt="BSc IT at LJ University · Web Development Intern at DG Intern Hub · Open to opportunities" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=900&color=5F93FF&center=true&vCenter=true&width=620&lines=BSc+IT+%40+LJ+University+%C2%B7+CGPI+8.58;Full+Stack+Web+Development+Intern+%40+Datheon;Building+AI+products+and+full-stack+apps;Open+to+opportunities" alt="BSc IT at LJ University · Full Stack Web Development Intern at Datheon · Open to opportunities" />
 
 <a href="https://vraj-gandhi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-3d7bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/vraj-gandhi-aiml-and-full-stack-developer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
@@ -16,7 +16,7 @@
 I'm a BSc IT student in Ahmedabad who likes starting from a real situation (students commuting to campus alone, farmers who need quick crop advice, a small business tracking stock) and building the software that makes it easier.
 
 - 🎓 **BSc Information Technology**, LJ University · 2024 – 2028 · CGPI 8.58 after Semester 4
-- 💼 **Web Development Intern** at DG Intern Hub · Aug 2026 – present
+- 💼 **Full Stack Web Development Intern** at Datheon · Oct – Nov 2026 · remote
 - 🧠 Going deeper into machine learning with Python, NumPy, Pandas and scikit-learn, and learning to take a model from a notebook to a reliable API
 - 🎯 Looking for roles as an **AI/ML Engineer · Full Stack Developer · Software Developer · Junior AI Engineer**
 
@@ -50,7 +50,7 @@ I'm a BSc IT student in Ahmedabad who likes starting from a real situation (stud
 
 ## 💼 Experience
 
-- **Web Development Intern**, DG Intern Hub · Aug 2026 – present
+- **Full Stack Web Development Intern**, Datheon (AI Systems & Automation Studio) · Oct 2026 – Nov 2026 · Remote: a four-week, project-based program with tasks published to a public GitHub repository
 - **Intern, Website Management & Admissions**, LJ University · Apr 2026 – Jul 2026
 
 ## 🏁 Hackathons & activities
