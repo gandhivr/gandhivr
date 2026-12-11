@@ -51,7 +51,7 @@ I'm a BSc IT student in Ahmedabad who likes starting from a real situation (stud
 ## 💼 Experience
 
 - **Full Stack Web Development Intern**, Datheon (AI Systems & Automation Studio) · Oct 2026 – Nov 2026 · Remote: a four-week, project-based program with tasks published to a public GitHub repository
-- **Intern, Website Management & Admissions**, LJ University · Apr 2026 – Jul 2026
+- **Intern, Website Management & Admissions**, LJ University · Apr 2026 – Aug 2026
 
 ## 🏁 Hackathons & activities
 
