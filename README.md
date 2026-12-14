@@ -24,9 +24,9 @@
 
 ## `> whoami`
 
-<table>
-<tr>
-<td width="58%" valign="top">
+
+
+
 
 ```python
 class Vraj:
@@ -44,8 +44,8 @@ class Vraj:
         return "Getting 1% better than yesterday 🚀"
 ```
 
-</td>
-<td width="42%" valign="top">
+
+
 
 - 🎓 BSc IT student, **CGPI 8.58** (after Sem 4)
 - 💼 Intern, Website Management & Admissions at **LJ University** (Apr to Aug 2026)
@@ -54,9 +54,9 @@ class Vraj:
 - 🎯 Goal: **industry-ready AI/ML and full-stack engineer**
 - 🤝 Open to internships and collaborations
 
-</td>
-</tr>
-</table>
+
+
+
 
 <br/>
 
