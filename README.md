@@ -68,7 +68,7 @@ class Vraj:
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=ts,nextjs,postgres,redis,git,github,vscode,postman,vercel,threejs&perline=10&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ts,nextjs,postgres,git,github,vscode,vercel&perline=7&theme=dark" />
 
 <br/><br/>
 
@@ -109,7 +109,7 @@ Full-stack ride-sharing platform for **verified students**, built with a team.
 ### 🎤 Smart Interview Platform → Tech Talk Mentor
 Interview-practice platform with dashboards, timed sessions and **Chart.js analytics**.
 
-- Prototype built in Next.js; full-stack version in progress with **Express + TypeScript, PostgreSQL and Redis**
+- Prototype built in Next.js; full-stack version in progress with **Express + TypeScript, PostgreSQL**
 - Integrating **Gemini, OpenAI and Ollama** to generate questions, score answers and transcribe speech
 
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
