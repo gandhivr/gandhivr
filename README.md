@@ -100,6 +100,7 @@ Full-stack ride-sharing platform for **verified students**, built with a team.
 ![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/-Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 [🌐 Live Demo](https://greenride-ai.vercel.app) · [💻 Code](https://github.com/gandhivr/GreenRide-AI)
 
