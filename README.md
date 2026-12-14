@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0b4f6c,70:1b6ca8,100:7B2FF7&height=280&section=header&text=VRAJ%20GANDHI&fontSize=64&fontColor=00F5A0&fontAlignY=38&animation=twinkling&desc=AI%2FML%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Hackathon%20Builder&descAlignY=60&descSize=20&descColor=ffffff" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0b4f6c,70:1b6ca8,100:7B2FF7&height=280&section=header&text=VRAJ%20GANDHI&fontSize=70&fontColor=00F5A0&fontAlignY=38&animation=twinkling&desc=AI%2FML%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Hackathon%20Builder&descAlignY=60&descSize=26&descColor=ffffff" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=00F5A0&center=true&vCenter=true&width=800&height=50&lines=%3E+Building+AI+agents+%26+full-stack+products;%3E+React+%7C+TypeScript+%7C+Node.js+%7C+Python;%3E+BSc+IT+%40+LJ+University%2C+Ahmedabad;%3E+Hackathon+builder.+Learning+in+public." alt="Typing SVG" />
@@ -154,6 +154,17 @@ Team-built inventory and order platform. I built the **Admin and Supplier module
 
 <div align="center">
 
+<h3>📌 Pinned Repositories</h3>
+
+<a href="https://github.com/gandhivr/GreenRide-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gandhivr&repo=GreenRide-AI&theme=radical&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/gandhivr/Smart-Interview-Plateform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gandhivr&repo=Smart-Interview-Plateform&theme=radical&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/gandhivr/Tech-Talk-Memtor-Main"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gandhivr&repo=Tech-Talk-Memtor-Main&theme=radical&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/gandhivr/Inventory-Management-V1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gandhivr&repo=Inventory-Management-V1&theme=radical&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/gandhivr/vraj-gandhi-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gandhivr&repo=vraj-gandhi-portfolio&theme=radical&hide_border=true&border_radius=12" /></a>
+<a href="https://github.com/gandhivr/weather-telemetry-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=gandhivr&repo=weather-telemetry-app&theme=radical&hide_border=true&border_radius=12" /></a>
+
+<br/>
+
 🛡️ **Research:** ZAST-Guard, a team defense for LLM document assistants against indirect prompt injection &nbsp;|&nbsp; 🚌 **Final-year project:** SAFARIX, Smart Bus Booking and Tracking System (MERN)
 
 <a href="https://github.com/gandhivr?tab=repositories">
@@ -218,6 +229,10 @@ Team-built inventory and order platform. I built the **Admin and Supplier module
 <div align="center">
 
 ### 💬 *"First, solve the problem. Then, write the code."*
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="80%" />
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Open_to-Internships_%26_Collaborations-00F5A0?style=for-the-badge&labelColor=0d1117" />
 
