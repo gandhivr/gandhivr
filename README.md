@@ -206,7 +206,7 @@ Team-built inventory and order platform. I built the **Admin and Supplier module
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gandhivr&theme=react-dark&hide_border=true&area=true&color=00F5A0&line=00D9F5&point=ffffff" width="100%" />
+<img src="https://ghchart.rshah.org/00F5A0/gandhivr" width="100%" alt="gandhivr contribution graph" />
 
 <br/>
 
