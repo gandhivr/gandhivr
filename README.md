@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=260&section=header&text=VRAJ%20GANDHI&fontSize=70&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=AI%2FML%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Hackathon%20Builder&descAlignY=62&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:0b4f6c,70:1b6ca8,100:7B2FF7&height=280&section=header&text=VRAJ%20GANDHI&fontSize=64&fontColor=00F5A0&fontAlignY=38&animation=twinkling&desc=AI%2FML%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Hackathon%20Builder&descAlignY=60&descSize=20&descColor=ffffff" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=00F5A0&center=true&vCenter=true&width=800&height=50&lines=%3E+Building+AI+agents+%26+full-stack+products;%3E+React+%7C+TypeScript+%7C+Node.js+%7C+Python;%3E+BSc+IT+%40+LJ+University%2C+Ahmedabad;%3E+Hackathon+builder.+Learning+in+public." alt="Typing SVG" />
@@ -223,6 +223,6 @@ Team-built inventory and order platform. I built the **Admin and Supplier module
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D9F5,100:00F5A0&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,35:1b6ca8,70:0b4f6c,100:0d1117&height=120&section=footer" />
 
 </div>
