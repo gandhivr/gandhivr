@@ -206,7 +206,7 @@ Team-built inventory and order platform. I built the **Admin and Supplier module
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/00F5A0/gandhivr" width="100%" alt="gandhivr contribution graph" />
+<img src="https://ghchart.rshah.org/00F5A0/gandhivr?v=2" width="100%" alt="gandhivr contribution graph" />
 
 <br/>
 
